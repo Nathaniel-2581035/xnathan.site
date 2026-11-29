@@ -14,9 +14,75 @@
 
   <a href="#konten" class="sr-only focus:not-sr-only focus:absolute focus:left-4 focus:top-4 focus:z-50 focus:rounded focus:bg-white focus:px-4 focus:py-2 focus:outline-2 focus:outline-[#d63a3b]">Lewati ke konten utama</a>
 
+  <!-- HEADER -->
+  <header class="sticky top-0 z-40 border-b border-gray-200 bg-white shadow-sm">
+    <!-- Baris atas: logo, bahasa, pencarian -->
+    <div class="mx-auto flex max-w-6xl items-center justify-between gap-4 px-4 py-3">
+      <div class="flex items-center gap-4">
+        <a href="#beranda" class="rounded focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[#d63a3b]">
+          <img src="images/logo.svg" alt="Logo Bank Victoria" class="h-7 w-auto md:h-8" width="160" height="28">
+        </a>
+        <span class="hidden text-xs text-[#6b6d70] sm:inline">
+          <a href="#beranda" class="font-semibold text-[#d63a3b] hover:underline focus-visible:outline-2 focus-visible:outline-[#d63a3b]" lang="id">ID</a>
+          <span aria-hidden="true" class="mx-1">|</span>
+          <a href="#beranda" class="hover:text-[#d63a3b] focus-visible:outline-2 focus-visible:outline-[#d63a3b]" lang="en">EN</a>
+        </span>
+      </div>
+
+      <form class="hidden md:block" role="search" onsubmit="return false">
+        <label for="cari" class="sr-only">Cari di situs</label>
+        <input id="cari" type="search" placeholder="Cari..." class="w-56 rounded border border-gray-300 bg-[#f3f6f7] px-3 py-1.5 text-sm placeholder:text-[#6b6d70] focus:border-[#d63a3b] focus:outline-2 focus:outline-[#d63a3b]/40">
+      </form>
+
+      <button id="tombol-menu" type="button" aria-controls="menu-utama" aria-expanded="false"
+        class="rounded p-2 text-[#333333] hover:bg-[#f3f6f7] focus-visible:outline-2 focus-visible:outline-[#d63a3b] md:hidden">
+        <span class="sr-only">Buka menu navigasi</span>
+        <svg class="h-6 w-6" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" d="M4 6h16M4 12h16M4 18h16"/></svg>
+      </button>
+    </div>
+
+    <!-- Baris navigasi -->
+    <nav id="menu-utama" aria-label="Navigasi utama" class="hidden border-t border-gray-100 md:block">
+      <div class="mx-auto flex max-w-6xl flex-col px-4 md:flex-row md:items-center md:justify-between">
+        <ul class="flex flex-col text-xs font-semibold uppercase tracking-wide md:flex-row md:items-center">
+          <li>
+            <a href="#beranda" class="flex items-center gap-2 border-b-2 border-transparent px-3 py-3 hover:border-[#d63a3b] hover:text-[#d63a3b] focus-visible:outline-2 focus-visible:outline-[#d63a3b]">
+              <svg class="h-4 w-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 11l9-8 9 8M5 10v10h14V10"/></svg>
+              <span class="md:sr-only">Beranda</span>
+            </a>
+          </li>
+          <li><a href="#tentang" class="block border-b-2 border-transparent px-3 py-3 hover:border-[#d63a3b] hover:text-[#d63a3b] focus-visible:outline-2 focus-visible:outline-[#d63a3b]">Tentang Kami</a></li>
+          <li><a href="#produk" class="block border-b-2 border-transparent px-3 py-3 hover:border-[#d63a3b] hover:text-[#d63a3b] focus-visible:outline-2 focus-visible:outline-[#d63a3b]">Produk dan Layanan</a></li>
+          <li><a href="#investor" class="block border-b-2 border-transparent px-3 py-3 hover:border-[#d63a3b] hover:text-[#d63a3b] focus-visible:outline-2 focus-visible:outline-[#d63a3b]">Hubungan Investor</a></li>
+          <li><a href="#berita" class="block border-b-2 border-transparent px-3 py-3 hover:border-[#d63a3b] hover:text-[#d63a3b] focus-visible:outline-2 focus-visible:outline-[#d63a3b]">Berita &amp; Promo</a></li>
+          <li><a href="#kontak" class="block border-b-2 border-transparent px-3 py-3 hover:border-[#d63a3b] hover:text-[#d63a3b] focus-visible:outline-2 focus-visible:outline-[#d63a3b]">Hubungi Kami</a></li>
+        </ul>
+        <a href="#layanan" class="my-3 inline-block rounded bg-[#d63a3b] px-5 py-2 text-center text-xs font-semibold text-white hover:bg-[#b52f30] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#d63a3b] md:my-0">Victoria Internet</a>
+      </div>
+    </nav>
+  </header>
+
   <main id="konten">
-    <h1>Bank Victoria - Recreate dengan Tailwind CSS</h1>
   </main>
 
+  <script>
+    // Tombol menu untuk layar HP
+    const tombol = document.getElementById('tombol-menu');
+    const menu = document.getElementById('menu-utama');
+    tombol.addEventListener('click', () => {
+      const buka = tombol.getAttribute('aria-expanded') === 'true';
+      tombol.setAttribute('aria-expanded', String(!buka));
+      menu.classList.toggle('hidden');
+    });
+    // Tutup menu setelah link dipilih (HP)
+    menu.querySelectorAll('a').forEach((a) =>
+      a.addEventListener('click', () => {
+        if (window.innerWidth < 768) {
+          menu.classList.add('hidden');
+          tombol.setAttribute('aria-expanded', 'false');
+        }
+      })
+    );
+  </script>
 </body>
 </html>
