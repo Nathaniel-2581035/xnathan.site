@@ -19,13 +19,13 @@
     <!-- Baris atas: logo, bahasa, pencarian -->
     <div class="mx-auto flex max-w-6xl items-center justify-between gap-4 px-4 py-3">
       <div class="flex items-center gap-4">
-        <a href="#beranda" class="rounded focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[#d63a3b]">
-          <img src="images/logo.svg" alt="Logo Bank Victoria" class="h-7 w-auto md:h-8" width="160" height="28">
+        <a href="index.html" class="rounded focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[#d63a3b]">
+          <img src="images/logo.svg" alt="Logo Bank Victoria, kembali ke beranda" class="h-7 w-auto md:h-8" width="160" height="28">
         </a>
         <span class="hidden text-xs text-[#6b6d70] sm:inline">
-          <a href="#beranda" class="font-semibold text-[#d63a3b] hover:underline focus-visible:outline-2 focus-visible:outline-[#d63a3b]" lang="id">ID</a>
+          <a href="index.html" class="font-semibold text-[#d63a3b] hover:underline focus-visible:outline-2 focus-visible:outline-[#d63a3b]" lang="id">ID</a>
           <span aria-hidden="true" class="mx-1">|</span>
-          <a href="#beranda" class="hover:text-[#d63a3b] focus-visible:outline-2 focus-visible:outline-[#d63a3b]" lang="en">EN</a>
+          <a href="index.html" class="hover:text-[#d63a3b] focus-visible:outline-2 focus-visible:outline-[#d63a3b]" lang="en">EN</a>
         </span>
       </div>
 
@@ -35,29 +35,30 @@
       </form>
 
       <button id="tombol-menu" type="button" aria-controls="menu-utama" aria-expanded="false"
-        class="rounded p-2 text-[#333333] hover:bg-[#f3f6f7] focus-visible:outline-2 focus-visible:outline-[#d63a3b] md:hidden">
+        class="rounded p-2 text-[#333333] transition-colors hover:bg-[#f3f6f7] active:bg-gray-200 focus-visible:outline-2 focus-visible:outline-[#d63a3b] lg:hidden">
         <span class="sr-only">Buka menu navigasi</span>
         <svg class="h-6 w-6" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" d="M4 6h16M4 12h16M4 18h16"/></svg>
       </button>
     </div>
 
-    <!-- Baris navigasi -->
-    <nav id="menu-utama" aria-label="Navigasi utama" class="hidden border-t border-gray-100 md:block">
-      <div class="mx-auto flex max-w-6xl flex-col px-4 md:flex-row md:items-center md:justify-between">
-        <ul class="flex flex-col text-xs font-semibold uppercase tracking-wide md:flex-row md:items-center">
+    <!-- Baris navigasi: menghubungkan kelima halaman -->
+    <nav id="menu-utama" aria-label="Navigasi utama" class="hidden border-t border-gray-100 lg:block">
+      <div class="mx-auto flex max-w-6xl flex-col px-4 lg:flex-row lg:items-center lg:justify-between">
+        <ul class="flex flex-col text-xs font-semibold uppercase tracking-wide lg:flex-row lg:items-center">
           <li>
-            <a href="#beranda" class="flex items-center gap-2 border-b-2 border-transparent px-3 py-3 hover:border-[#d63a3b] hover:text-[#d63a3b] focus-visible:outline-2 focus-visible:outline-[#d63a3b]">
+            <a href="index.html" aria-current="page" class="flex items-center gap-2 border-b-2 border-[#d63a3b] text-[#d63a3b] px-3 py-3 transition-colors duration-200 hover:border-[#d63a3b] hover:text-[#d63a3b] focus-visible:outline-2 focus-visible:outline-[#d63a3b]">
               <svg class="h-4 w-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 11l9-8 9 8M5 10v10h14V10"/></svg>
-              <span class="md:sr-only">Beranda</span>
+              <span class="lg:sr-only">Beranda</span>
             </a>
           </li>
-          <li><a href="#tentang" class="block border-b-2 border-transparent px-3 py-3 hover:border-[#d63a3b] hover:text-[#d63a3b] focus-visible:outline-2 focus-visible:outline-[#d63a3b]">Tentang Kami</a></li>
-          <li><a href="#produk" class="block border-b-2 border-transparent px-3 py-3 hover:border-[#d63a3b] hover:text-[#d63a3b] focus-visible:outline-2 focus-visible:outline-[#d63a3b]">Produk dan Layanan</a></li>
-          <li><a href="#investor" class="block border-b-2 border-transparent px-3 py-3 hover:border-[#d63a3b] hover:text-[#d63a3b] focus-visible:outline-2 focus-visible:outline-[#d63a3b]">Hubungan Investor</a></li>
-          <li><a href="#berita" class="block border-b-2 border-transparent px-3 py-3 hover:border-[#d63a3b] hover:text-[#d63a3b] focus-visible:outline-2 focus-visible:outline-[#d63a3b]">Berita &amp; Promo</a></li>
-          <li><a href="#kontak" class="block border-b-2 border-transparent px-3 py-3 hover:border-[#d63a3b] hover:text-[#d63a3b] focus-visible:outline-2 focus-visible:outline-[#d63a3b]">Hubungi Kami</a></li>
+          <li><a href="index.html#tentang" class="block border-b-2 border-transparent px-3 py-3 transition-colors duration-200 hover:border-[#d63a3b] hover:text-[#d63a3b] focus-visible:outline-2 focus-visible:outline-[#d63a3b]">Tentang Kami</a></li>
+          <li><a href="index.html#produk" class="block border-b-2 border-transparent px-3 py-3 transition-colors duration-200 hover:border-[#d63a3b] hover:text-[#d63a3b] focus-visible:outline-2 focus-visible:outline-[#d63a3b]">Produk dan Layanan</a></li>
+          <li><a href="biodata.html" class="block border-b-2 border-transparent px-3 py-3 transition-colors duration-200 hover:border-[#d63a3b] hover:text-[#d63a3b] focus-visible:outline-2 focus-visible:outline-[#d63a3b]">Biodata</a></li>
+          <li><a href="posts.html" class="block border-b-2 border-transparent px-3 py-3 transition-colors duration-200 hover:border-[#d63a3b] hover:text-[#d63a3b] focus-visible:outline-2 focus-visible:outline-[#d63a3b]">Posts</a></li>
+          <li><a href="freepage.html" class="block border-b-2 border-transparent px-3 py-3 transition-colors duration-200 hover:border-[#d63a3b] hover:text-[#d63a3b] focus-visible:outline-2 focus-visible:outline-[#d63a3b]">Halaman Bebas</a></li>
+          <li><a href="contact_us.html" class="block border-b-2 border-transparent px-3 py-3 transition-colors duration-200 hover:border-[#d63a3b] hover:text-[#d63a3b] focus-visible:outline-2 focus-visible:outline-[#d63a3b]">Hubungi Kami</a></li>
         </ul>
-        <a href="#layanan" class="my-3 inline-block rounded bg-[#d63a3b] px-5 py-2 text-center text-xs font-semibold text-white hover:bg-[#b52f30] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#d63a3b] md:my-0">Victoria Internet</a>
+        <a href="index.html#layanan" class="my-3 inline-block rounded bg-[#d63a3b] px-5 py-2 text-center text-xs font-semibold text-white transition-colors duration-200 hover:bg-[#b52f30] active:bg-[#9c2829] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#d63a3b] lg:my-0">Victoria Internet</a>
       </div>
     </nav>
   </header>
@@ -325,8 +326,8 @@
 
   <!-- FOOTER -->
   <footer id="kontak" class="scroll-mt-28 border-t border-gray-200 bg-white">
-    <div class="mx-auto grid max-w-6xl gap-8 px-4 py-10 md:grid-cols-3">
-      <div class="md:col-span-2">
+    <div class="mx-auto grid max-w-6xl gap-8 px-4 py-10 md:grid-cols-2 lg:grid-cols-4">
+      <div class="lg:col-span-2">
         <h2 class="mb-3 text-base font-semibold text-[#d63a3b]">Kantor Pusat</h2>
         <address class="text-sm not-italic leading-relaxed">
           Gedung Graha BIP, Jln. Gatot Subroto Kav. 23, lantai 1, 9, dan 10, Jakarta Selatan, 12930<br>
@@ -337,43 +338,41 @@
           PT Bank Victoria International Tbk berizin dan diawasi oleh Otoritas Jasa Keuangan dan Bank Indonesia serta merupakan peserta penjaminan Lembaga Penjamin Simpanan.
         </p>
       </div>
-      <div class="flex flex-col items-start gap-4 md:items-center">
-        <a href="tel:1500977" class="flex items-center gap-3 rounded-full border border-gray-300 px-4 py-2 text-lg font-semibold hover:border-[#d63a3b] focus-visible:outline-2 focus-visible:outline-[#d63a3b]">
+
+      <div>
+        <h2 class="mb-3 text-base font-semibold text-[#d63a3b]">Tautan Kampus</h2>
+        <ul class="space-y-2 text-sm">
+          <li><a href="https://fti.unai.edu/" target="_blank" rel="noopener" class="hover:text-[#d63a3b] hover:underline focus-visible:outline-2 focus-visible:outline-[#d63a3b]">FTI UNAI<span class="sr-only"> (tab baru)</span> &#8599;</a></li>
+          <li><a href="https://unai.edu/" target="_blank" rel="noopener" class="hover:text-[#d63a3b] hover:underline focus-visible:outline-2 focus-visible:outline-[#d63a3b]">Website UNAI<span class="sr-only"> (tab baru)</span> &#8599;</a></li>
+        </ul>
+        <h2 class="mb-3 mt-6 text-base font-semibold text-[#d63a3b]">Halaman Proyek</h2>
+        <ul class="space-y-2 text-sm">
+          <li><a href="biodata.html" class="hover:text-[#d63a3b] hover:underline focus-visible:outline-2 focus-visible:outline-[#d63a3b]">Biodata</a></li>
+          <li><a href="posts.html" class="hover:text-[#d63a3b] hover:underline focus-visible:outline-2 focus-visible:outline-[#d63a3b]">Posts</a></li>
+          <li><a href="freepage.html" class="hover:text-[#d63a3b] hover:underline focus-visible:outline-2 focus-visible:outline-[#d63a3b]">Halaman Bebas</a></li>
+          <li><a href="contact_us.html" class="hover:text-[#d63a3b] hover:underline focus-visible:outline-2 focus-visible:outline-[#d63a3b]">Hubungi Kami</a></li>
+        </ul>
+      </div>
+
+      <div class="flex flex-col items-start gap-4">
+        <a href="tel:1500977" class="flex items-center gap-3 rounded-full border border-gray-300 px-4 py-2 text-lg font-semibold transition-colors hover:border-[#d63a3b] focus-visible:outline-2 focus-visible:outline-[#d63a3b]">
           <span class="grid h-9 w-9 place-items-center rounded-full bg-[#d63a3b] text-white" aria-hidden="true">
             <svg class="h-5 w-5" fill="currentColor" viewBox="0 0 24 24"><path d="M6.6 10.8a15.1 15.1 0 006.6 6.6l2.2-2.2a1 1 0 011-.25 11.4 11.4 0 003.6.57 1 1 0 011 1V20a1 1 0 01-1 1A17 17 0 013 4a1 1 0 011-1h3.5a1 1 0 011 1c0 1.25.2 2.45.57 3.6a1 1 0 01-.25 1z"/></svg>
           </span>
           1500 977 <span class="text-sm font-normal">(24 Jam)</span>
         </a>
         <ul class="flex gap-3" aria-label="Media sosial">
-          <li><a href="https://www.facebook.com/BankVictoriaID" target="_blank" rel="noopener" class="grid h-9 w-9 place-items-center rounded-full bg-[#d63a3b] text-sm font-bold text-white hover:bg-[#b52f30] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#d63a3b]" aria-label="Facebook Bank Victoria (tab baru)">f</a></li>
-          <li><a href="https://www.instagram.com/bankvictoria" target="_blank" rel="noopener" class="grid h-9 w-9 place-items-center rounded-full bg-[#d63a3b] text-xs font-bold text-white hover:bg-[#b52f30] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#d63a3b]" aria-label="Instagram Bank Victoria (tab baru)">IG</a></li>
-          <li><a href="https://www.youtube.com/results?search_query=bank+victoria" target="_blank" rel="noopener" class="grid h-9 w-9 place-items-center rounded-full bg-[#d63a3b] text-xs font-bold text-white hover:bg-[#b52f30] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#d63a3b]" aria-label="YouTube Bank Victoria (tab baru)">▶</a></li>
+          <li><a href="https://www.facebook.com/BankVictoriaID" target="_blank" rel="noopener" class="grid h-9 w-9 place-items-center rounded-full bg-[#d63a3b] text-sm font-bold text-white transition-colors hover:bg-[#b52f30] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#d63a3b]" aria-label="Facebook Bank Victoria (tab baru)">f</a></li>
+          <li><a href="https://www.instagram.com/bankvictoria" target="_blank" rel="noopener" class="grid h-9 w-9 place-items-center rounded-full bg-[#d63a3b] text-xs font-bold text-white transition-colors hover:bg-[#b52f30] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#d63a3b]" aria-label="Instagram Bank Victoria (tab baru)">IG</a></li>
+          <li><a href="https://www.youtube.com/results?search_query=bank+victoria" target="_blank" rel="noopener" class="grid h-9 w-9 place-items-center rounded-full bg-[#d63a3b] text-xs font-bold text-white transition-colors hover:bg-[#b52f30] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#d63a3b]" aria-label="YouTube Bank Victoria (tab baru)">&#9654;</a></li>
         </ul>
       </div>
     </div>
-    <div class="bg-[#d63a3b] py-3 text-center text-xs text-white">
-      <p>&copy; PT Bank Victoria International, Tbk &middot; Recreate untuk Final Project oleh Nathaniel Adelio</p>
+    <div class="bg-[#d63a3b] px-4 py-3 text-center text-xs text-white">
+      <p>&copy; PT Bank Victoria International, Tbk &middot; Recreate untuk Final Project oleh Nathaniel Adelio (2581035)</p>
     </div>
   </footer>
 
-  <script>
-    // Tombol menu untuk layar HP
-    const tombol = document.getElementById('tombol-menu');
-    const menu = document.getElementById('menu-utama');
-    tombol.addEventListener('click', () => {
-      const buka = tombol.getAttribute('aria-expanded') === 'true';
-      tombol.setAttribute('aria-expanded', String(!buka));
-      menu.classList.toggle('hidden');
-    });
-    // Tutup menu setelah link dipilih (HP)
-    menu.querySelectorAll('a').forEach((a) =>
-      a.addEventListener('click', () => {
-        if (window.innerWidth < 768) {
-          menu.classList.add('hidden');
-          tombol.setAttribute('aria-expanded', 'false');
-        }
-      })
-    );
-  </script>
+  <script src="js/menu.js"></script>
 </body>
 </html>
