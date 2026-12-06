@@ -1,0 +1,7 @@
+Nama              : Nathaniel Adelio
+NIM               : 2581035
+
+GitHub repository : https://github.com/Nathaniel-2581035/xnathan.site
+Live Vercel URL   : https://xnathansite.vercel.app
+Original homepage : https://www.victoriabank.co.id
+Custom domain     : xnathan.site
