@@ -1,0 +1,207 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Biodata - Nathaniel Adelio | xnathan.site</title>
+  <meta name="description" content="Biodata Nathaniel Adelio, mahasiswa Teknik Informatika FTI UNAI, beserta refleksi kelas Web Programming.">
+  <link rel="icon" href="images/logo.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+</head>
+<body class="bg-white font-['Open_Sans',sans-serif] text-[14px] text-[#333333] antialiased">
+
+  <a href="#konten" class="sr-only focus:not-sr-only focus:absolute focus:left-4 focus:top-4 focus:z-50 focus:rounded focus:bg-white focus:px-4 focus:py-2 focus:outline-2 focus:outline-[#d63a3b]">Lewati ke konten utama</a>
+
+  <!-- HEADER -->
+  <header class="sticky top-0 z-40 border-b border-gray-200 bg-white shadow-sm">
+    <!-- Baris atas: logo, bahasa, pencarian -->
+    <div class="mx-auto flex max-w-6xl items-center justify-between gap-4 px-4 py-3">
+      <div class="flex items-center gap-4">
+        <a href="index.html" class="rounded focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[#d63a3b]">
+          <img src="images/logo.svg" alt="Logo Bank Victoria, kembali ke beranda" class="h-7 w-auto md:h-8" width="160" height="28">
+        </a>
+        <span class="hidden text-xs text-[#6b6d70] sm:inline">
+          <a href="index.html" class="font-semibold text-[#d63a3b] hover:underline focus-visible:outline-2 focus-visible:outline-[#d63a3b]" lang="id">ID</a>
+          <span aria-hidden="true" class="mx-1">|</span>
+          <a href="index.html" class="hover:text-[#d63a3b] focus-visible:outline-2 focus-visible:outline-[#d63a3b]" lang="en">EN</a>
+        </span>
+      </div>
+
+      <form class="hidden md:block" role="search" onsubmit="return false">
+        <label for="cari" class="sr-only">Cari di situs</label>
+        <input id="cari" type="search" placeholder="Cari..." class="w-56 rounded border border-gray-300 bg-[#f3f6f7] px-3 py-1.5 text-sm placeholder:text-[#6b6d70] focus:border-[#d63a3b] focus:outline-2 focus:outline-[#d63a3b]/40">
+      </form>
+
+      <button id="tombol-menu" type="button" aria-controls="menu-utama" aria-expanded="false"
+        class="rounded p-2 text-[#333333] transition-colors hover:bg-[#f3f6f7] active:bg-gray-200 focus-visible:outline-2 focus-visible:outline-[#d63a3b] lg:hidden">
+        <span class="sr-only">Buka menu navigasi</span>
+        <svg class="h-6 w-6" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" d="M4 6h16M4 12h16M4 18h16"/></svg>
+      </button>
+    </div>
+
+    <!-- Baris navigasi: menghubungkan kelima halaman -->
+    <nav id="menu-utama" aria-label="Navigasi utama" class="hidden border-t border-gray-100 lg:block">
+      <div class="mx-auto flex max-w-6xl flex-col px-4 lg:flex-row lg:items-center lg:justify-between">
+        <ul class="flex flex-col text-xs font-semibold uppercase tracking-wide lg:flex-row lg:items-center">
+          <li>
+            <a href="index.html" class="flex items-center gap-2 border-b-2 border-transparent px-3 py-3 transition-colors duration-200 hover:border-[#d63a3b] hover:text-[#d63a3b] focus-visible:outline-2 focus-visible:outline-[#d63a3b]">
+              <svg class="h-4 w-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 11l9-8 9 8M5 10v10h14V10"/></svg>
+              <span class="lg:sr-only">Beranda</span>
+            </a>
+          </li>
+          <li><a href="index.html#tentang" class="block border-b-2 border-transparent px-3 py-3 transition-colors duration-200 hover:border-[#d63a3b] hover:text-[#d63a3b] focus-visible:outline-2 focus-visible:outline-[#d63a3b]">Tentang Kami</a></li>
+          <li><a href="index.html#produk" class="block border-b-2 border-transparent px-3 py-3 transition-colors duration-200 hover:border-[#d63a3b] hover:text-[#d63a3b] focus-visible:outline-2 focus-visible:outline-[#d63a3b]">Produk dan Layanan</a></li>
+          <li><a href="biodata.html" aria-current="page" class="block border-b-2 border-[#d63a3b] text-[#d63a3b] px-3 py-3 transition-colors duration-200 hover:border-[#d63a3b] hover:text-[#d63a3b] focus-visible:outline-2 focus-visible:outline-[#d63a3b]">Biodata</a></li>
+          <li><a href="posts.html" class="block border-b-2 border-transparent px-3 py-3 transition-colors duration-200 hover:border-[#d63a3b] hover:text-[#d63a3b] focus-visible:outline-2 focus-visible:outline-[#d63a3b]">Posts</a></li>
+          <li><a href="freepage.html" class="block border-b-2 border-transparent px-3 py-3 transition-colors duration-200 hover:border-[#d63a3b] hover:text-[#d63a3b] focus-visible:outline-2 focus-visible:outline-[#d63a3b]">Perjalanan Saya</a></li>
+          <li><a href="contact_us.html" class="block border-b-2 border-transparent px-3 py-3 transition-colors duration-200 hover:border-[#d63a3b] hover:text-[#d63a3b] focus-visible:outline-2 focus-visible:outline-[#d63a3b]">Hubungi Kami</a></li>
+        </ul>
+        <a href="index.html#layanan" class="my-3 inline-block rounded bg-[#d63a3b] px-5 py-2 text-center text-xs font-semibold text-white transition-colors duration-200 hover:bg-[#b52f30] active:bg-[#9c2829] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#d63a3b] lg:my-0">Victoria Internet</a>
+      </div>
+    </nav>
+  </header>
+
+  <main id="konten">
+
+    <section aria-labelledby="judul-halaman" class="bg-gradient-to-r from-[#fff5f5] via-white to-[#fde8e8]">
+      <div class="mx-auto max-w-6xl px-4 py-10 md:py-14">
+        <nav aria-label="Breadcrumb" class="mb-3 text-xs text-[#6b6d70]">
+          <ol class="flex flex-wrap gap-1">
+            <li><a href="index.html" class="hover:text-[#d63a3b] hover:underline focus-visible:outline-2 focus-visible:outline-[#d63a3b]">Beranda</a></li>
+            <li aria-hidden="true">/</li>
+            <li aria-current="page" class="font-semibold text-[#d63a3b]">Biodata</li>
+          </ol>
+        </nav>
+        <h1 id="judul-halaman" class="text-3xl font-bold leading-tight md:text-4xl">Biodata</h1>
+        <p class="mt-3 max-w-2xl text-base leading-relaxed text-[#555555]">Kenalan singkat dengan pembuat website ini, plus cerita saya selama satu semester belajar web programming.</p>
+      </div>
+    </section>
+
+    <section aria-labelledby="judul-profil" class="bg-[#f3f6f7] py-12">
+      <div class="mx-auto grid max-w-5xl gap-8 px-4 md:grid-cols-[280px_1fr] md:items-start">
+        <figure class="mx-auto w-full max-w-[280px]">
+          <img src="images/foto-nathan.jpg" alt="Foto Nathaniel Adelio" width="640" height="800"
+            class="aspect-[4/5] w-full rounded-lg border-4 border-white object-cover shadow-md">
+          <figcaption class="mt-3 text-center text-xs text-[#6b6d70]">Nathaniel Adelio</figcaption>
+        </figure>
+
+        <article class="rounded-lg border-t-4 border-[#d63a3b] bg-white p-5 shadow-sm md:p-8">
+          <h2 id="judul-profil" class="text-2xl font-semibold">Nathaniel Adelio</h2>
+          <p class="mt-1 text-sm text-[#6b6d70]">Mahasiswa Teknik Informatika, Universitas Advent Indonesia</p>
+
+          <dl class="mt-5 text-sm">
+              <div class="grid gap-1 border-b border-gray-100 py-3 sm:grid-cols-[160px_1fr] sm:gap-4">
+                <dt class="text-xs font-semibold uppercase tracking-wider text-[#6b6d70]">Nama</dt>
+                <dd class="font-semibold">Nathaniel Adelio</dd>
+              </div>
+              <div class="grid gap-1 border-b border-gray-100 py-3 sm:grid-cols-[160px_1fr] sm:gap-4">
+                <dt class="text-xs font-semibold uppercase tracking-wider text-[#6b6d70]">NIM</dt>
+                <dd class="font-semibold">2581035</dd>
+              </div>
+              <div class="grid gap-1 border-b border-gray-100 py-3 sm:grid-cols-[160px_1fr] sm:gap-4">
+                <dt class="text-xs font-semibold uppercase tracking-wider text-[#6b6d70]">Fakultas</dt>
+                <dd class="font-semibold">Fakultas Teknologi Informasi</dd>
+              </div>
+              <div class="grid gap-1 border-b border-gray-100 py-3 sm:grid-cols-[160px_1fr] sm:gap-4">
+                <dt class="text-xs font-semibold uppercase tracking-wider text-[#6b6d70]">Program Studi</dt>
+                <dd class="font-semibold">Teknik Informatika</dd>
+              </div>
+              <div class="grid gap-1 border-b border-gray-100 py-3 sm:grid-cols-[160px_1fr] sm:gap-4">
+                <dt class="text-xs font-semibold uppercase tracking-wider text-[#6b6d70]">Hobi</dt>
+                <dd class="font-semibold">Menonton</dd>
+              </div>
+          </dl>
+
+          <h3 class="mt-6 text-xs font-semibold uppercase tracking-wider text-[#6b6d70]">Skill</h3>
+          <ul class="mt-3 flex flex-wrap gap-2" aria-label="Daftar skill">
+                <li class="rounded-full border border-[#f6b8b8] bg-[#fff5f5] px-3 py-1 text-sm font-semibold text-[#b52f30] transition-colors duration-200 hover:bg-[#d63a3b] hover:text-white">Basic Coding</li>
+                <li class="rounded-full border border-[#f6b8b8] bg-[#fff5f5] px-3 py-1 text-sm font-semibold text-[#b52f30] transition-colors duration-200 hover:bg-[#d63a3b] hover:text-white">HTML</li>
+                <li class="rounded-full border border-[#f6b8b8] bg-[#fff5f5] px-3 py-1 text-sm font-semibold text-[#b52f30] transition-colors duration-200 hover:bg-[#d63a3b] hover:text-white">Tailwind CSS</li>
+                <li class="rounded-full border border-[#f6b8b8] bg-[#fff5f5] px-3 py-1 text-sm font-semibold text-[#b52f30] transition-colors duration-200 hover:bg-[#d63a3b] hover:text-white">JavaScript</li>
+                <li class="rounded-full border border-[#f6b8b8] bg-[#fff5f5] px-3 py-1 text-sm font-semibold text-[#b52f30] transition-colors duration-200 hover:bg-[#d63a3b] hover:text-white">C++</li>
+                <li class="rounded-full border border-[#f6b8b8] bg-[#fff5f5] px-3 py-1 text-sm font-semibold text-[#b52f30] transition-colors duration-200 hover:bg-[#d63a3b] hover:text-white">MySQL</li>
+          </ul>
+        </article>
+      </div>
+    </section>
+
+    <section aria-labelledby="judul-testimoni" class="py-12">
+      <div class="mx-auto max-w-3xl px-4">
+        <h2 id="judul-testimoni" class="mb-6 text-2xl font-semibold md:text-3xl">Testimoni Kelas Web Programming</h2>
+        <figure class="relative rounded-lg bg-[#fff5f5] p-6 md:p-8">
+          <span class="absolute -top-5 left-6 text-6xl font-bold leading-none text-[#d63a3b]" aria-hidden="true">&ldquo;</span>
+          <blockquote class="space-y-4 text-base leading-relaxed">
+            <p>
+              Jujur, kelas ini cukup susah buat saya. Banyak hal baru yang harus dipelajari sekaligus, mulai dari HTML,
+              JavaScript, sampai Tailwind CSS, dan sering kali saya belum langsung paham saat pertama kali belajar.
+            </p>
+            <p>
+              Yang saya ambil dari satu semester ini: semuanya bisa dipahami, asal pelan-pelan. Saya harus mengulang materi
+              berkali-kali, mencoba lagi, dan memahaminya sedikit demi sedikit. Website Bank Victoria ini adalah hasil
+              dari proses belajar itu.
+            </p>
+          </blockquote>
+          <figcaption class="mt-5 border-t border-[#f6b8b8] pt-4 text-sm">
+            <span class="font-semibold">Nathaniel Adelio</span>
+            <span class="text-[#6b6d70]"> &middot; Teknik Informatika, FTI UNAI</span>
+          </figcaption>
+        </figure>
+      </div>
+    </section>
+  </main>
+
+  <!-- FOOTER -->
+  <footer id="kontak" class="scroll-mt-28 border-t border-gray-200 bg-white">
+    <div class="mx-auto grid max-w-6xl gap-8 px-4 py-10 md:grid-cols-2 lg:grid-cols-4">
+      <div class="lg:col-span-2">
+        <h2 class="mb-3 text-base font-semibold text-[#d63a3b]">Kantor Pusat</h2>
+        <address class="text-sm not-italic leading-relaxed">
+          Gedung Graha BIP, Jln. Gatot Subroto Kav. 23, lantai 1, 9, dan 10, Jakarta Selatan, 12930<br>
+          Telp: <a href="tel:+62215228888" class="hover:text-[#d63a3b] hover:underline focus-visible:outline-2 focus-visible:outline-[#d63a3b]">(021) 522 8888</a> |
+          <a href="tel:+62215228777" class="hover:text-[#d63a3b] hover:underline focus-visible:outline-2 focus-visible:outline-[#d63a3b]">(021) 522 8777</a>
+        </address>
+        <p class="mt-4 max-w-xl text-xs leading-relaxed text-[#666666]">
+          PT Bank Victoria International Tbk berizin dan diawasi oleh Otoritas Jasa Keuangan dan Bank Indonesia serta merupakan peserta penjaminan Lembaga Penjamin Simpanan.
+        </p>
+      </div>
+
+      <div>
+        <h2 class="mb-3 text-base font-semibold text-[#d63a3b]">Tautan Kampus</h2>
+        <ul class="space-y-2 text-sm">
+          <li><a href="https://fti.unai.edu/" target="_blank" rel="noopener" class="hover:text-[#d63a3b] hover:underline focus-visible:outline-2 focus-visible:outline-[#d63a3b]">FTI UNAI<span class="sr-only"> (tab baru)</span> &#8599;</a></li>
+          <li><a href="https://unai.edu/" target="_blank" rel="noopener" class="hover:text-[#d63a3b] hover:underline focus-visible:outline-2 focus-visible:outline-[#d63a3b]">Website UNAI<span class="sr-only"> (tab baru)</span> &#8599;</a></li>
+        </ul>
+        <h2 class="mb-3 mt-6 text-base font-semibold text-[#d63a3b]">Halaman Proyek</h2>
+        <ul class="space-y-2 text-sm">
+          <li><a href="biodata.html" class="hover:text-[#d63a3b] hover:underline focus-visible:outline-2 focus-visible:outline-[#d63a3b]">Biodata</a></li>
+          <li><a href="posts.html" class="hover:text-[#d63a3b] hover:underline focus-visible:outline-2 focus-visible:outline-[#d63a3b]">Posts</a></li>
+          <li><a href="freepage.html" class="hover:text-[#d63a3b] hover:underline focus-visible:outline-2 focus-visible:outline-[#d63a3b]">Perjalanan Saya</a></li>
+          <li><a href="contact_us.html" class="hover:text-[#d63a3b] hover:underline focus-visible:outline-2 focus-visible:outline-[#d63a3b]">Hubungi Kami</a></li>
+        </ul>
+      </div>
+
+      <div class="flex flex-col items-start gap-4">
+        <a href="tel:1500977" class="flex items-center gap-3 rounded-full border border-gray-300 px-4 py-2 text-lg font-semibold transition-colors hover:border-[#d63a3b] focus-visible:outline-2 focus-visible:outline-[#d63a3b]">
+          <span class="grid h-9 w-9 place-items-center rounded-full bg-[#d63a3b] text-white" aria-hidden="true">
+            <svg class="h-5 w-5" fill="currentColor" viewBox="0 0 24 24"><path d="M6.6 10.8a15.1 15.1 0 006.6 6.6l2.2-2.2a1 1 0 011-.25 11.4 11.4 0 003.6.57 1 1 0 011 1V20a1 1 0 01-1 1A17 17 0 013 4a1 1 0 011-1h3.5a1 1 0 011 1c0 1.25.2 2.45.57 3.6a1 1 0 01-.25 1z"/></svg>
+          </span>
+          1500 977 <span class="text-sm font-normal">(24 Jam)</span>
+        </a>
+        <ul class="flex gap-3" aria-label="Media sosial">
+          <li><a href="https://www.facebook.com/BankVictoriaID" target="_blank" rel="noopener" class="grid h-9 w-9 place-items-center rounded-full bg-[#d63a3b] text-sm font-bold text-white transition-colors hover:bg-[#b52f30] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#d63a3b]" aria-label="Facebook Bank Victoria (tab baru)">f</a></li>
+          <li><a href="https://www.instagram.com/bankvictoria" target="_blank" rel="noopener" class="grid h-9 w-9 place-items-center rounded-full bg-[#d63a3b] text-xs font-bold text-white transition-colors hover:bg-[#b52f30] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#d63a3b]" aria-label="Instagram Bank Victoria (tab baru)">IG</a></li>
+          <li><a href="https://www.youtube.com/results?search_query=bank+victoria" target="_blank" rel="noopener" class="grid h-9 w-9 place-items-center rounded-full bg-[#d63a3b] text-xs font-bold text-white transition-colors hover:bg-[#b52f30] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#d63a3b]" aria-label="YouTube Bank Victoria (tab baru)">&#9654;</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="bg-[#d63a3b] px-4 py-3 text-center text-xs text-white">
+      <p>&copy; PT Bank Victoria International, Tbk &middot; Recreate untuk Final Project oleh Nathaniel Adelio (2581035)</p>
+    </div>
+  </footer>
+
+  <script src="js/menu.js"></script>
+</body>
+</html>
