@@ -9,7 +9,9 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
-  <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <!-- Tailwind v3 Play CDN: works on older iOS Safari too (v4 browser build needs Safari 16.4+) -->
+  <style>[class*="focus:outline-2"]:focus,[class*="focus-visible:outline-2"]:focus-visible{outline-style:solid}</style>
 </head>
 <body class="bg-white font-['Open_Sans',sans-serif] text-[14px] text-[#333333] antialiased">
 
@@ -91,7 +93,7 @@
     <section aria-labelledby="judul-timeline" class="bg-[#f3f6f7] py-12">
       <div class="mx-auto max-w-3xl px-4">
         <h2 id="judul-timeline" class="mb-8 text-2xl font-semibold md:text-3xl">Timeline</h2>
-        <ol class="relative before:absolute before:bottom-2 before:left-2.5 before:top-2 before:w-0.5 before:bg-[#f6b8b8] md:before:left-4.5">
+        <ol class="relative before:absolute before:bottom-2 before:left-2.5 before:top-2 before:w-0.5 before:bg-[#f6b8b8] md:before:left-[18px]">
 
           <li class="relative pb-10 pl-10 last:pb-0 md:pl-14">
             <span class="absolute left-0 top-1.5 h-5 w-5 rounded-full border-4 border-[#d63a3b] bg-white md:left-2" aria-hidden="true"></span>

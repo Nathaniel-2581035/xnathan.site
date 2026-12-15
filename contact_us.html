@@ -9,7 +9,9 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
-  <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <!-- Tailwind v3 Play CDN: works on older iOS Safari too (v4 browser build needs Safari 16.4+) -->
+  <style>[class*="focus:outline-2"]:focus,[class*="focus-visible:outline-2"]:focus-visible{outline-style:solid}</style>
 </head>
 <body class="bg-white font-['Open_Sans',sans-serif] text-[14px] text-[#333333] antialiased">
 
@@ -99,25 +101,25 @@
           <div class="grid gap-5 md:grid-cols-2">
           <div>
             <label for="nama" class="block text-sm font-semibold">Nama Lengkap <span class="text-[#d63a3b]" aria-hidden="true">*</span></label>
-            <input id="nama" name="nama" type="text" autocomplete="off" placeholder="Contoh: Budi Santoso" class="mt-1 block w-full rounded border border-gray-300 bg-white px-3 py-2.5 text-base transition-colors duration-200 placeholder:text-gray-400 hover:border-gray-400 focus:border-[#d63a3b] focus:bg-[#fffafa] focus:outline-none focus:ring-2 focus:ring-[#d63a3b]/30 aria-invalid:border-[#d63a3b] aria-invalid:bg-[#fff5f5]" aria-describedby="error-nama">
+            <input id="nama" name="nama" type="text" autocomplete="off" placeholder="Contoh: Budi Santoso" class="mt-1 block w-full rounded border border-gray-300 bg-white px-3 py-2.5 text-base transition-colors duration-200 placeholder:text-gray-400 hover:border-gray-400 focus:border-[#d63a3b] focus:bg-[#fffafa] focus:outline-none focus:ring-2 focus:ring-[#d63a3b]/30 aria-[invalid=true]:border-[#d63a3b] aria-[invalid=true]:bg-[#fff5f5]" aria-describedby="error-nama">
             
             <p id="error-nama" class="mt-1 text-sm font-medium text-[#b52f30]" hidden></p>
           </div>
           <div>
             <label for="nim" class="block text-sm font-semibold">Student ID (NIM) <span class="text-[#d63a3b]" aria-hidden="true">*</span></label>
-            <input id="nim" name="nim" type="text" inputmode="numeric" autocomplete="off" placeholder="Contoh: 2500001" class="mt-1 block w-full rounded border border-gray-300 bg-white px-3 py-2.5 text-base transition-colors duration-200 placeholder:text-gray-400 hover:border-gray-400 focus:border-[#d63a3b] focus:bg-[#fffafa] focus:outline-none focus:ring-2 focus:ring-[#d63a3b]/30 aria-invalid:border-[#d63a3b] aria-invalid:bg-[#fff5f5]" aria-describedby="error-nim">
+            <input id="nim" name="nim" type="text" inputmode="numeric" autocomplete="off" placeholder="Contoh: 2500001" class="mt-1 block w-full rounded border border-gray-300 bg-white px-3 py-2.5 text-base transition-colors duration-200 placeholder:text-gray-400 hover:border-gray-400 focus:border-[#d63a3b] focus:bg-[#fffafa] focus:outline-none focus:ring-2 focus:ring-[#d63a3b]/30 aria-[invalid=true]:border-[#d63a3b] aria-[invalid=true]:bg-[#fff5f5]" aria-describedby="error-nim">
             
             <p id="error-nim" class="mt-1 text-sm font-medium text-[#b52f30]" hidden></p>
           </div>
           <div>
             <label for="email" class="block text-sm font-semibold">Alamat Email <span class="text-[#d63a3b]" aria-hidden="true">*</span></label>
-            <input id="email" name="email" type="email" autocomplete="off" placeholder="nama@contoh.com" class="mt-1 block w-full rounded border border-gray-300 bg-white px-3 py-2.5 text-base transition-colors duration-200 placeholder:text-gray-400 hover:border-gray-400 focus:border-[#d63a3b] focus:bg-[#fffafa] focus:outline-none focus:ring-2 focus:ring-[#d63a3b]/30 aria-invalid:border-[#d63a3b] aria-invalid:bg-[#fff5f5]" aria-describedby="error-email">
+            <input id="email" name="email" type="email" autocomplete="off" placeholder="nama@contoh.com" class="mt-1 block w-full rounded border border-gray-300 bg-white px-3 py-2.5 text-base transition-colors duration-200 placeholder:text-gray-400 hover:border-gray-400 focus:border-[#d63a3b] focus:bg-[#fffafa] focus:outline-none focus:ring-2 focus:ring-[#d63a3b]/30 aria-[invalid=true]:border-[#d63a3b] aria-[invalid=true]:bg-[#fff5f5]" aria-describedby="error-email">
             
             <p id="error-email" class="mt-1 text-sm font-medium text-[#b52f30]" hidden></p>
           </div>
           <div>
             <label for="fakultas" class="block text-sm font-semibold">Fakultas/Jurusan <span class="text-[#d63a3b]" aria-hidden="true">*</span></label>
-            <select id="fakultas" name="fakultas" class="mt-1 block w-full rounded border border-gray-300 bg-white px-3 py-2.5 text-base transition-colors duration-200 placeholder:text-gray-400 hover:border-gray-400 focus:border-[#d63a3b] focus:bg-[#fffafa] focus:outline-none focus:ring-2 focus:ring-[#d63a3b]/30 aria-invalid:border-[#d63a3b] aria-invalid:bg-[#fff5f5]" aria-describedby="error-fakultas">
+            <select id="fakultas" name="fakultas" class="mt-1 block w-full rounded border border-gray-300 bg-white px-3 py-2.5 text-base transition-colors duration-200 placeholder:text-gray-400 hover:border-gray-400 focus:border-[#d63a3b] focus:bg-[#fffafa] focus:outline-none focus:ring-2 focus:ring-[#d63a3b]/30 aria-[invalid=true]:border-[#d63a3b] aria-[invalid=true]:bg-[#fff5f5]" aria-describedby="error-fakultas">
               <option value="">-- Pilih fakultas/jurusan --</option>
               <option value="Fakultas Teknologi Informasi - Teknik Informatika">Fakultas Teknologi Informasi - Teknik Informatika</option>
               <option value="Fakultas Teknologi Informasi - Sistem Informasi">Fakultas Teknologi Informasi - Sistem Informasi</option>
@@ -132,7 +134,7 @@
           </div>
           <div>
             <label for="tanggal" class="block text-sm font-semibold">Tanggal Lahir <span class="text-[#d63a3b]" aria-hidden="true">*</span></label>
-            <input id="tanggal" name="tanggal" type="date" max="2026-12-31" class="mt-1 block w-full rounded border border-gray-300 bg-white px-3 py-2.5 text-base transition-colors duration-200 placeholder:text-gray-400 hover:border-gray-400 focus:border-[#d63a3b] focus:bg-[#fffafa] focus:outline-none focus:ring-2 focus:ring-[#d63a3b]/30 aria-invalid:border-[#d63a3b] aria-invalid:bg-[#fff5f5]" aria-describedby="error-tanggal">
+            <input id="tanggal" name="tanggal" type="date" max="2026-12-31" class="mt-1 block w-full rounded border border-gray-300 bg-white px-3 py-2.5 text-base transition-colors duration-200 placeholder:text-gray-400 hover:border-gray-400 focus:border-[#d63a3b] focus:bg-[#fffafa] focus:outline-none focus:ring-2 focus:ring-[#d63a3b]/30 aria-[invalid=true]:border-[#d63a3b] aria-[invalid=true]:bg-[#fff5f5]" aria-describedby="error-tanggal">
             
             <p id="error-tanggal" class="mt-1 text-sm font-medium text-[#b52f30]" hidden></p>
           </div>
@@ -153,13 +155,13 @@
 
           <div>
             <label for="alamat" class="block text-sm font-semibold">Alamat <span class="text-[#d63a3b]" aria-hidden="true">*</span></label>
-            <textarea id="alamat" name="alamat" rows="3" placeholder="Contoh: Jl. Kolonel Masturi No. 288, Parongpong" class="mt-1 block w-full rounded border border-gray-300 bg-white px-3 py-2.5 text-base transition-colors duration-200 placeholder:text-gray-400 hover:border-gray-400 focus:border-[#d63a3b] focus:bg-[#fffafa] focus:outline-none focus:ring-2 focus:ring-[#d63a3b]/30 aria-invalid:border-[#d63a3b] aria-invalid:bg-[#fff5f5]" aria-describedby="error-alamat"></textarea>
+            <textarea id="alamat" name="alamat" rows="3" placeholder="Contoh: Jl. Kolonel Masturi No. 288, Parongpong" class="mt-1 block w-full rounded border border-gray-300 bg-white px-3 py-2.5 text-base transition-colors duration-200 placeholder:text-gray-400 hover:border-gray-400 focus:border-[#d63a3b] focus:bg-[#fffafa] focus:outline-none focus:ring-2 focus:ring-[#d63a3b]/30 aria-[invalid=true]:border-[#d63a3b] aria-[invalid=true]:bg-[#fff5f5]" aria-describedby="error-alamat"></textarea>
             
             <p id="error-alamat" class="mt-1 text-sm font-medium text-[#b52f30]" hidden></p>
           </div>
           <div>
             <label for="telepon" class="block text-sm font-semibold">Nomor Telepon <span class="text-[#d63a3b]" aria-hidden="true">*</span></label>
-            <input id="telepon" name="telepon" type="text" inputmode="numeric" autocomplete="off" placeholder="Contoh: 081234567890" class="mt-1 block w-full rounded border border-gray-300 bg-white px-3 py-2.5 text-base transition-colors duration-200 placeholder:text-gray-400 hover:border-gray-400 focus:border-[#d63a3b] focus:bg-[#fffafa] focus:outline-none focus:ring-2 focus:ring-[#d63a3b]/30 aria-invalid:border-[#d63a3b] aria-invalid:bg-[#fff5f5]" aria-describedby="error-telepon hint-telepon">
+            <input id="telepon" name="telepon" type="text" inputmode="numeric" autocomplete="off" placeholder="Contoh: 081234567890" class="mt-1 block w-full rounded border border-gray-300 bg-white px-3 py-2.5 text-base transition-colors duration-200 placeholder:text-gray-400 hover:border-gray-400 focus:border-[#d63a3b] focus:bg-[#fffafa] focus:outline-none focus:ring-2 focus:ring-[#d63a3b]/30 aria-[invalid=true]:border-[#d63a3b] aria-[invalid=true]:bg-[#fff5f5]" aria-describedby="error-telepon hint-telepon">
             <p id="hint-telepon" class="mt-1 text-xs text-[#6b6d70]">Hanya angka, minimal 10 digit.</p>
             <p id="error-telepon" class="mt-1 text-sm font-medium text-[#b52f30]" hidden></p>
           </div>
